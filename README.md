@@ -2,10 +2,21 @@
 
 A collection of desktop wallpapers for Holonight. Select an image below to open the full-resolution PNG.
 
-| Wallpaper | Resolution |
-| --- | --- |
-| [Glass Neon Waves](wallpapers/abstract/glass-neon-waves.png) | 4096 × 2305 |
-| [Neon Waves](wallpapers/abstract/neon-vawes.png) | 5376 × 3072 |
+## Wallpaper Gallery
+
+### Abstract
+
+| Wallpaper | Resolution | Thumbnail |
+| --- | --- | --- |
+| [Glass Neon Waves](wallpapers/abstract/glass-neon-waves.png) | 4096 × 2305 | [![Glass Neon Waves](thumbnails/abstract/glass-neon-waves.webp)](wallpapers/abstract/glass-neon-waves.png) |
+| [Neon Waves](wallpapers/abstract/neon-vawes.png) | 5376 × 3072 | [![Neon Waves](thumbnails/abstract/neon-vawes.webp)](wallpapers/abstract/neon-vawes.png) |
+| [Violet Nebula Waves](wallpapers/abstract/violet-nebula-waves.png) | 4096 × 2305 | [![Violet Nebula Waves](thumbnails/abstract/violet-nebula-waves.webp)](wallpapers/abstract/violet-nebula-waves.png) |
+
+### Fantasy
+
+| Wallpaper | Resolution | Thumbnail |
+| --- | --- | --- |
+| [Magic Forest](wallpapers/fantasy/magic-forest.png) | 4096 × 2305 | [![Magic Forest](thumbnails/fantasy/magic-forest.webp)](wallpapers/fantasy/magic-forest.png) |
 
 ## License
 
